@@ -1,17 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
+</head>
     <title>Your Name VR</title>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+    <script src="https://unpkg.com/aframe-environment-component/dist/aframe-environment-component.min.js"></script>
 </head>
 <!-- Main body of the website goes below -->
+</head>
 <body>
+<a-scene>
+    <a-entity environment="preset: egypt; dressingAmount: 500;skyColor:orange;"></a-entity>
+<!-- Museum floor starts here -->
+ <a-cylinder id="floor" position="0 0 0" radius="7.5" color="purple" height="0.1"></a-cylinder>
+<a-box id="box1" position="0 0 0" rotation="0 0 0" scale="1 1 1" color="purple"></a-box>
 
+
+
+
+
+
+</a-scene>
 
 
 
 
 </body>
-</html>
+</html> 
+
+
 
 
